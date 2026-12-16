@@ -4,8 +4,8 @@ import java.util.Arrays;
 import java.util.Comparator;
 
 /**
- * Orders byte arrays lexicographically, treating each byte as unsigned (0..255).
- * A shorter array that is a prefix of a longer one sorts first.
+ * Compares byte arrays as unsigned bytes in lexicographical order.
+ * A shorter array that is a prefix of a longer array sorts first.
  */
 public final class ByteArrayComparator implements Comparator<byte[]> {
 

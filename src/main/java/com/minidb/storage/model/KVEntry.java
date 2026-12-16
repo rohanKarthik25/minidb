@@ -18,6 +18,10 @@ public record KVEntry(byte[] key, byte[] value) {
     public KVEntry {
         Objects.requireNonNull(key, "key must not be null");
         Objects.requireNonNull(value, "value must not be null");
+
+         if (key.length == 0) {
+        throw new IllegalArgumentException("key must not be empty");
+    }
     }
 
     @Override
